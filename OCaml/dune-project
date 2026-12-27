@@ -1,0 +1,9 @@
+(lang dune 3.15)
+(name parrot_requirements)
+(package
+ (name parrot_requirements)
+ (synopsis "Parrot Requirements Kata")
+ (allow_empty)
+ (depends
+  (ocaml (>= 4.14))
+  (alcotest :with-test)))

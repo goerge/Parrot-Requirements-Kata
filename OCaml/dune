@@ -1,0 +1,4 @@
+(library
+ (name parrot)
+ (modules parrot)
+ (instrumentation (backend bisect_ppx)))
